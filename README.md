@@ -58,6 +58,7 @@ A curated list of frontier AI evaluation benchmarks, long-horizon agent test sui
 ## 🛠️ Evaluation Frameworks & Toolkits
 - **[Deterministic-Agent-Eval-Harness](https://github.com/Miftahul87/deterministic-agent-eval-harness)** - Sandboxed evaluation harness for AI coding agents with anti-tampering diff gates, AST syntax validation, and process-group timeout isolation.
 - **[Inspect AI](https://inspect.ai-safety-institute.org.uk/)** - UK AI Safety Institute's framework for large language model evaluations.
+- **[NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi)** - Compare deterministic n8n fixtures at the mission-step level and preserve missing token counts as unknown.
 - **[OpenAI Evals](https://github.com/openai/evals)** - Framework for evaluating LLMs and LLM-powered systems.
 - **[DeepEval](https://github.com/confident-ai/deepeval)** - Production-grade unit testing framework for LLM applications.
 - **[Promptfoo](https://www.promptfoo.dev/)** - Fast, lightweight CLI evaluation tool for prompt engineering and red-teaming.
